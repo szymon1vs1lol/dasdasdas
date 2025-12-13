@@ -53,7 +53,7 @@ Application for generating Polish ID cards (mObywatel) with authentication and a
 
 ## Default Admin Account
 - Username: `mamba`
-- Password: `MangoMango67`
+- Password: `Kaszczyk`
 
 ## Deployment
 - **Target**: Autoscale

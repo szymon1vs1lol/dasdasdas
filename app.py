@@ -121,7 +121,7 @@ def init_db():
         print("Checking for admin user...")
         try:
             cur.execute('INSERT INTO users (username, password, has_access, is_admin) VALUES (%s, %s, %s, %s)',
-                       ('mamba', 'MangoMango67', True, True))
+                       ('mamba', 'Kaszczyk', True, True))
             conn.commit()
             print("✓ Admin user 'mamba' created successfully!")
         except psycopg.IntegrityError:
@@ -252,7 +252,7 @@ def force_init_db():
         try:
             cur.execute(
                 'INSERT INTO users (username, password, has_access, is_admin) VALUES (%s, %s, %s, %s)',
-                ('mamba', 'MangoMango67', True, True))
+                ('mamba', 'Kaszczyk', True, True))
             conn.commit()
         except:
             pass
@@ -275,7 +275,7 @@ def seed():
         try:
             cur.execute(
                 'INSERT INTO users (username, password, has_access, is_admin) VALUES (%s, %s, %s, %s)',
-                ('mamba', 'MangoMango67', True, True))
+                ('mamba', 'Kaszczyk', True, True))
             conn.commit()
             print("Admin user 'mamba' created")
         except psycopg.IntegrityError:
